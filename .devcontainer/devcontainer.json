@@ -1,0 +1,18 @@
+{
+	"name": "AI/ML Environment",
+	"image": "mcr.microsoft.com/devcontainers/python:3.11-bookworm",
+
+	// This command runs *after* the container is built
+	// It installs all your AI tools
+	"postCreateCommand": "pip install jupyterlab torch torchvision tensorflow pandas scikit-learn onnx onnxruntime",
+
+	// This section auto-installs the Python & Jupyter extensions
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"ms-python.python",
+				"ms-toolsai.jupyter"
+			]
+		}
+	}
+}s
